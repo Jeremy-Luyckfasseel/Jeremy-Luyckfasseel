@@ -41,14 +41,23 @@ RabbitMQ. Runs in Docker with a test suite and a CI pipeline.
 
 `Python` `Odoo 17` `XML-RPC` `RabbitMQ` `Docker` `PostgreSQL`
 
+### 🛠 [Pitwall](https://github.com/Jeremy-Luyckfasseel/Pitwall) — work in progress
+
+I wasn't happy with how the school project turned out, so I'm rebuilding the idea for a different use case —
+a karting business — and learning Go along the way. Slow and occasional, but it's where I go when I want to
+write something from scratch.
+
+`Go`
+
 ## Tech
 
-| | |
-| --- | --- |
-| **Languages** | Python · JavaScript · TypeScript · SQL |
-| **Integration & infra** | RabbitMQ · Docker · XML-RPC · REST · PostgreSQL · MySQL · GitHub Actions |
-| **Data & AI** | Retrieval-Augmented Generation · LLM prompting and evaluation · data governance |
-| **Ways of working** | Git · Agile sprints · BPMN · AI-assisted development |
+**Languages** — Python · JavaScript · TypeScript · SQL
+
+**Integration & infra** — RabbitMQ · Docker · XML-RPC · REST · PostgreSQL · MySQL · GitHub Actions
+
+**Data & AI** — Retrieval-Augmented Generation · LLM prompting and evaluation · data governance
+
+**Ways of working** — Git · Agile sprints · BPMN · AI-assisted development
 
 ## Also
 
@@ -61,6 +70,7 @@ we grounded an LLM in a data catalog and demoed it against a model querying the 
 
 <div align="center">
 
-[![Stats](https://github-readme-stats.vercel.app/api?username=Jeremy-Luyckfasseel&show_icons=true&theme=github_dark&hide_border=true&count_private=true&include_all_commits=true)](https://github.com/Jeremy-Luyckfasseel)
+[![Followers](https://img.shields.io/github/followers/Jeremy-Luyckfasseel?style=for-the-badge&logo=github&color=1f3a5f&labelColor=0d1117)](https://github.com/Jeremy-Luyckfasseel?tab=followers)
+[![Stars](https://img.shields.io/github/stars/Jeremy-Luyckfasseel?style=for-the-badge&logo=github&color=1f3a5f&labelColor=0d1117)](https://github.com/Jeremy-Luyckfasseel?tab=repositories)
 
 </div>
