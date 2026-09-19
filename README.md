@@ -1,113 +1,66 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f3a5f,100:58A6FF&height=200&section=header&text=Jeremy+Luyckfasseel&fontSize=46&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=ERP+Developer+%E2%80%A2+System+Integrator+%E2%80%A2+Belgium&descSize=16&descAlignY=65&descFontColor=8b949e" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f3a5f,100:58A6FF&height=180&section=header&text=Jeremy%20Luyckfasseel&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=Applied%20Computer%20Science%20student%20%E2%80%A2%20Belgium&descSize=16&descAlignY=58&descFontColor=8b949e" />
 
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=58A6FF&center=true&vCenter=true&width=620&lines=Building+enterprise-grade+ERP+solutions;Automating+complex+business+workflows;Clean+architecture+meets+business+intelligence;Odoo+%7C+Python+%7C+System+Integration" alt="Typing SVG" />
-
-<br/>
-
-[![Status](https://img.shields.io/badge/Open%20for%20Opportunities-22c55e?style=for-the-badge&logoColor=white)](https://www.linkedin.com/in/jeremy-luyckfasseel-97244a32b)
-[![Location](https://img.shields.io/badge/Belgium-3b82f6?style=for-the-badge&logo=googlemaps&logoColor=white)](https://en.wikipedia.org/wiki/Belgium)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jeremy-luyckfasseel-97244a32b)
 [![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:luyckfasseel.jeremy@gmail.com)
-[![GitHub Followers](https://img.shields.io/github/followers/Jeremy-Luyckfasseel?label=Followers&style=for-the-badge&logo=github&color=58A6FF)](https://github.com/Jeremy-Luyckfasseel?tab=followers)
-[![Profile Views](https://komarev.com/ghpvc/?username=Jeremy-Luyckfasseel&style=for-the-badge&color=58A6FF&label=Profile+Views)](https://github.com/Jeremy-Luyckfasseel)
+[![Location](https://img.shields.io/badge/Belgium-3b82f6?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
 
-</div>
+## About
 
-<br/>
+Third-year Applied Computer Science student at Erasmushogeschool Brussel, specialising in Business IT.
+I like the seam between a business problem and the system that has to answer it — integrations, data, and
+the modelling in between.
 
-<!-- ─────────────────────────────────────────── ABOUT ─── -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:1f3a5f&height=40&text=%E2%97%88%20ABOUT%20ME&fontColor=58A6FF&fontSize=18&fontAlign=12&fontAlignY=62" width="100%" />
+**Looking for an internship: 8 March to 28 May 2027**, in data, analytics, integration or business analysis.
+Open to talking about anything in that space.
 
-<br/>
+Final-year electives: Data Science, Machine Learning, Data Management, SAP Integration, System Automation & Scripting.
+
+## Featured
+
+### 🏁 [Race Strategy Optimiser](https://github.com/Jeremy-Luyckfasseel/Race-Strategies)
+
+A pit-wall tool for GT7 endurance racing, built for the championship I race in.
+
+Simulates around 4,000 tyre-compound plans lap by lap and returns the one covering the most distance.
+Converts measured lap times to full-tank equivalents, then corrects every lap for the fuel actually on board.
+Models tyre degradation, pit-lane losses, mandatory stops, and stint assignment across drivers under
+minimum drive-time rules. The live half decodes the PlayStation 5 telemetry stream at 60 Hz, draws the
+circuit from GPS, detects pit exits and recalculates strategy mid-race.
+
+Known gaps, honestly: no safety-car handling, and the tyre-change decision only looks one stint ahead.
+
+`JavaScript` `Node` `React` `WebSocket` `UDP`
+
+### 🧾 [Odoo Event POS integration](https://github.com/IntegrationProject-Groep1/Kassa)
+
+Part of an eight-team, ~25-student integration project. I led the point-of-sale team.
+
+I built the Python service that drives Odoo 17 Point of Sale over its XML-RPC API — deliberately without
+writing code inside Odoo itself — and publishes sales and payment data to the rest of the platform over
+RabbitMQ. Runs in Docker with a test suite and a CI pipeline.
+
+`Python` `Odoo 17` `XML-RPC` `RabbitMQ` `Docker` `PostgreSQL`
+
+## Tech
+
+| | |
+| --- | --- |
+| **Languages** | Python · JavaScript · TypeScript · SQL |
+| **Integration & infra** | RabbitMQ · Docker · XML-RPC · REST · PostgreSQL · MySQL · GitHub Actions |
+| **Data & AI** | Retrieval-Augmented Generation · LLM prompting and evaluation · data governance |
+| **Ways of working** | Git · Agile sprints · BPMN · AI-assisted development |
+
+## Also
+
+🥈 2nd of 48 teams at the Next Level Challenge 2026, a 24-hour hackathon on a Collibra use case —
+we grounded an LLM in a data catalog and demoed it against a model querying the database blind.
+
+🗣️ Dutch and French native, English C2.
+
+---
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=400&pause=150&color=58A6FF&background=00000000&multiline=true&repeat=false&width=700&height=210&lines=NAME+++%E2%86%92++Jeremy+Luyckfasseel;ROLE+++%E2%86%92++ERP+Developer+%26+System+Integrator;BASE+++%E2%86%92++Belgium;FOCUS++%E2%86%92++Odoo+ERP+Customization+%26+Module+Dev;CRAFT++%E2%86%92++Third-party+Integrations+%26+Automated+Workflows;STYLE++%E2%86%92++Clean+Architecture+%C2%B7+Domain-driven+Design;GOAL+++%E2%86%92++Transform+Complexity+into+Elegant+Solutions" alt="About Me" />
+[![Stats](https://github-readme-stats.vercel.app/api?username=Jeremy-Luyckfasseel&show_icons=true&theme=github_dark&hide_border=true&count_private=true&include_all_commits=true)](https://github.com/Jeremy-Luyckfasseel)
 
 </div>
-
-<br/>
-
-<!-- ──────────────────────────────────────── TECH STACK ─── -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:1f3a5f&height=40&text=%E2%9F%A1%20TECH%20ARSENAL&fontColor=58A6FF&fontSize=18&fontAlign=14&fontAlignY=62" width="100%" />
-
-<br/>
-
-| Domain | Technologies |
-|---|---|
-| **Languages** | ![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E) |
-| **Frameworks & Platforms** | ![Odoo](https://img.shields.io/badge/Odoo-875A7B?style=flat-square&logo=odoo&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-0db7ed?style=flat-square&logo=docker&logoColor=white) ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white) |
-| **Practices** | ![BPMN](https://img.shields.io/badge/BPMN-0078D4?style=flat-square&logoColor=white) ![Clean%20Architecture](https://img.shields.io/badge/Clean%20Architecture-6B7280?style=flat-square) ![Data%20Analysis](https://img.shields.io/badge/Data%20Analysis-F2C94C?style=flat-square&logoColor=000) |
-| **Emerging** | ![AI-Assisted Dev](https://img.shields.io/badge/AI--Assisted%20Dev-FF4B4B?style=flat-square&logo=openai&logoColor=white) ![Automation](https://img.shields.io/badge/Automation-f97316?style=flat-square&logoColor=white) |
-
-<br/>
-
-<!-- ──────────────────────────────── FEATURED PROJECT ─── -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:1f3a5f&height=40&text=%E2%AC%A1%20FEATURED%20PROJECT&fontColor=58A6FF&fontSize=18&fontAlign=17&fontAlignY=62" width="100%" />
-
-<br/>
-
-### [Odoo Event POS System](https://github.com/IntegrationProject-Groep1/Kassa)
-
-> A robust, asynchronous Point of Sale solution built for large-scale event management.
-
-| Feature | Details |
-|---|---|
-| **CRM Integration** | Real-time sync with Salesforce via RabbitMQ messaging |
-| **Hardware Support** | IoT badge scanners for seamless customer identification |
-| **Architecture** | Designed for scalability and high availability |
-
-![Odoo](https://img.shields.io/badge/Odoo-875A7B?style=flat-square&logo=odoo&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-0db7ed?style=flat-square&logo=docker&logoColor=white)
-![Salesforce](https://img.shields.io/badge/Salesforce-00A1E0?style=flat-square&logo=salesforce&logoColor=white)
-
-<br/>
-
-<!-- ──────────────────────────────────── GITHUB STATS ─── -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:1f3a5f&height=40&text=%E2%97%89%20GITHUB%20ACTIVITY&fontColor=58A6FF&fontSize=18&fontAlign=16&fontAlignY=62" width="100%" />
-
-<br/>
-
-<p align="center">
-  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=Jeremy-Luyckfasseel&show_icons=true&theme=github_dark&hide_border=true&count_private=true&include_all_commits=true" />
-  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jeremy-Luyckfasseel&layout=compact&theme=github_dark&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Jeremy-Luyckfasseel&theme=github-dark-blue&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Jeremy-Luyckfasseel&theme=github-compact&hide_border=true&area=true" width="95%" />
-</p>
-
-<br/>
-
-<!-- ──────────────────────────────────── WHAT I BRING ─── -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:1f3a5f&height=40&text=%E2%8C%AC%20WHAT%20I%20BRING&fontColor=58A6FF&fontSize=18&fontAlign=14&fontAlignY=62" width="100%" />
-
-<br/>
-
-- **Business Mindset** — I design systems that solve actual business problems, not just write code.
-- **ERP Expertise** — Specialized in Odoo module development, customization, and third-party integrations.
-- **Clean Architecture** — Committed to separation of concerns, maintainability, and scalable design.
-
-<br/>
-
-<!-- ─────────────────────────────────────────── FOOTER ─── -->
-<div align="center">
-
-*"Turning complex business requirements into seamless technical solutions."*
-
-<br/>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jeremy-luyckfasseel-97244a32b)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:luyckfasseel.jeremy@gmail.com)
-
-</div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:58A6FF,50:1f3a5f,100:0d1117&height=120&section=footer" />
