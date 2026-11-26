@@ -25,7 +25,7 @@ It simulates stop, tyre and fuel combinations lap by lap and re-plans from live 
 
 [pitowl.com](https://pitowl.com) · [Instagram](https://www.instagram.com/pitowlhq) · [TikTok](https://www.tiktok.com/@pitowlhq)
 
-`JavaScript` `Node` `React` `WebSocket` `UDP`
+`JavaScript` `TypeScript` `Node` `React` `WebSocket` `UDP`
 
 ### 🧾 [Odoo Event POS integration](https://github.com/IntegrationProject-Groep1/Kassa)
 
